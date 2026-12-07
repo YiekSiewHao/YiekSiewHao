@@ -18,6 +18,7 @@ I'm a maker from Malaysia, now studying Mechanical Engineering (minor in AI) at 
 |---|---|---|
 | [EssayGuide](https://essayguide-website.vercel.app/) | Essay-learning app on the App Store and Google Play | Flutter, Firebase, RevenueCat, Next.js |
 | [TEND](https://devpost.com/software/tend-cartesian-gripper-with-tactile-vision-assistance) | Robotic gripper with touch and vision that opens pill bottles for people with a weak grip | Fusion 360, ESP32-C6, Python, Three.js, Gemini |
+| [Sotong 🦑](https://sotong-self.vercel.app) | Daily Malaysian trivia game where the rarest correct answer scores the most, with a pixel-art KL scene and live answer rarity ([code](https://github.com/YiekSiewHao/sotong)) | JavaScript, Canvas, Vercel Functions, Upstash Redis |
 | [Crave 2 Cave](https://github.com/YiekSiewHao/crave2cave-project) | Group-order food delivery service for a remote college campus. Won the KYUEM Start-Up Hackathon 2025. | React, Firebase |
 | [AISR / GestureGuide Pro](https://github.com/YiekSiewHao/gestureguidepro) | Webcam stroke-rehabilitation exercises powered by AI. Won the KYUEM AI Hackathon. | TensorFlow.js, Teachable Machine |
 | [hao-recording](https://github.com/YiekSiewHao/hao-recording) | Personal AI recording assistant | Python |
